@@ -1,4 +1,4 @@
-# FedPromptZero
+# FedPromptZero (or FedLLM-Zero in my code)
 
 Official implementation of:
 
